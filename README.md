@@ -7,6 +7,6 @@ than $50K, once with and once without the attributes sex and race.
 
 Data: UCI Adult / Census Income, https://archive.ics.uci.edu/dataset/2/adult
 
-The files adult.data and adult.test are in the adult folder. 
+The files adult.data and adult.test are in the adult zipfile. 
 
 To run: open adult_income_analysis.ipynb and run all cells. 
